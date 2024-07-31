@@ -1,8 +1,8 @@
-### 1. ¿Qué trabajo completaste la semana pasada?
-La semana pasada discutimos sobre los diferentes temas e ideas que podrían ser utilizadas para la elección del proyecto, también realizamos el product vision y el product vision board.
+### 1. What work did you complete last week?
+Last week we discussed about the different themes and ideas that could be used for the choice of the project, we also made the product vision and the product vision board.
 
-### 2. ¿Te enfrentaste a algún problema?
-Claro, tuvimos distintos problemas más que todo a la hora de la elección del proyecto ya que tuvimos la idea desde el principio pero no estábamos tan seguros si eran una idea fácil de desarrollar, pero decidimos de tomar el riesgo.
+### 2. Did you face any problems?
+Sure, we had different problems mostly when it came to the choice of the project since we had the idea from the beginning but we were not so sure if it was an easy idea to develop, but we decided to take the risk.
 
-### 3. ¿Qué has planeado para esta semana?
-Paea esta semana tenemos planeado hacer la investigación sobre las diferentes requisitos que puede llegar a contar nuestro proyecto y realizar la documentación en GitHub.
+### 3. What do you have planned for this week?
+For this week we have planned to do the research about the different requirements that our project may have and make the documentation on GitHub.
