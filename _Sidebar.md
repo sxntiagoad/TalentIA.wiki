@@ -1,7 +1,13 @@
 ## Deliverables
 
+1. [Deliverable 1: Project definition and Software Requirements Specification](#)
+2. [Deliverable 2: Solution design and Functionality preview](#)
+3. [Deliverable 3: MVP](#)
+4. [Deliverable 4: MVP + Documentation](#)
+
 ## Reports
-1. Weekly meetings
+
+Weekly meetings
 
 1. [Weekly 1: 2024-01-30](https://github.com/sxntiagoad/TalentIA/wiki/Weekly-1)
 2. [Weekly 2: 2024-02-07](https://github.com/sxntiagoad/TalentIA/wiki/Weekly-2)
@@ -19,7 +25,7 @@
 14. [Weekly 14: 2024-05-07](#)
 15. [Weekly 15: 2024-05-14](#)
 
-2. Retrospective
+Retrospective
 
 1. [Retrospective 1](#)
 2. [Retrospective 2](#)
