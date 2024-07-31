@@ -36,5 +36,6 @@ Retrospective
 
 1. [Team members](https://github.com/sxntiagoad/TalentIA/wiki/Team-Members)
 2. [Product Vision](https://github.com/sxntiagoad/TalentIA/wiki/Vision-Board)
+3. [Domain Model](https://github.com/sxntiagoad/TalentIA/wiki/Domain-Model)
 
 ## Templates
