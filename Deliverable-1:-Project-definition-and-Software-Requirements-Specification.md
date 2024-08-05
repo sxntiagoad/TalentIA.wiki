@@ -1,7 +1,7 @@
 # Table of Contents
 
 1. [Introduction](#introduction)
-   1. [Purpose](#purpose)
+   1.  [Purpose](#purpose)
    2. [Scope](#scope)
    3. [Product overview](#product-overview)
       1. [Product perspective](#product-perspective)
