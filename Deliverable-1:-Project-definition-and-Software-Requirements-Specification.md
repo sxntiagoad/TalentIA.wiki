@@ -86,6 +86,17 @@ the website must be able to handle parallel operations without compromising perf
 
 The platform must include audit functions that allow tracking and logging of all activities performed in the system. This is crucial to maintain transparency and to comply with security and privacy regulations.
 
+> Control functions:
+
+Provide robust administration controls that allow platform administrators to manage users, job postings, and content efficiently. In addition, access controls should be implemented to ensure that only authorized users can perform certain actions.
+
+> Signal handshake protocols:
+
+TalentIA will implement robust handshake protocols to ensure reliable and secure communication between users and the platform. These protocols will optimize bandwidth and response times, ensuring fast and efficient data transmission. Error handling mechanisms will be in place to quickly address any transmission issues, while encryption will safeguard the integrity and confidentiality of data. The protocols will be compatible with various devices and scalable to handle increasing workloads. They will also include resilience to interruptions, with clear documentation provided to support integration with other applications.
+
+> Quality requirements:
+
+
 ### 1.4 Definitions
 
 
