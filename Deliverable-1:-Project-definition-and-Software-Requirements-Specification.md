@@ -96,7 +96,19 @@ TalentIA will implement robust handshake protocols to ensure reliable and secure
 
 > Quality requirements:
 
+TalentIA must meet high quality standards in terms of reliability, availability, and performance. This includes the ability of the platform to be available 24/7 with minimal downtime, as well as the ability to handle large volumes of traffic without degrading performance.
 
+> Criticality of the application:
+
+As a recruitment and job search platform, TalentIA is critical to users who rely on it to obtain jobs or hire employees. Therefore, the stability and reliability of the platform are of utmost importance.
+
+> Safety and security considerations:
+
+Data security is a priority at TalentIA. The platform must implement strong security measures, continuous monitoring to detect and prevent unauthorized access or security breaches.
+
+> Physical/mental considerations:
+
+TalentIA must be accessible to users with physical or cognitive disabilities. This includes the implementation of accessibility features, the user interface must be intuitive and easy to use to reduce the mental burden on all users, regardless of their technical capabilities.
 ### 1.4 Definitions
 
 
