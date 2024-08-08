@@ -52,7 +52,7 @@
 
 
 ### 3.2 Functions
-  FN-01: The web app shall display job postings and available services without requiring user authentication.
+*FN-01: The web app shall display job postings and available services without requiring user authentication.
 
 2FN-02: If users attempt to post their services or apply for a job, the system must require user authentication.
 FN-03: The web app must provide a homepage with a well-designed interface containing types of jobs, types of services, and details that help to introduce TalentIA.
