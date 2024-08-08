@@ -60,30 +60,73 @@
 
 •FN-04: The homepage shall provide job posting functionality for authenticated users, allowing them to complete all necessary details.
 
-FN-05: The homepage shall provide a functionality for authenticated users to apply for jobs.
-FN-06: The web app shall provide a dedicated services page accessible to all users.
-FN-07: The web app shall provide a dedicated jobs page accessible to all users.
-FN-08: The web app should provide a graphic interface on the jobs or services pages with a list that shows all the jobs related to the user.
-FN-09: The web app should provide a profile page for the user or company.
-FN-10: The web app should provide a component on the homepage that allows logged-in users to access their profile.
-FN-11: The web app should provide a component on the homepage that allows non-logged-in users to access the login or registration page.
-FN-12: The web app must provide search filters allowing users to narrow down their search based on criteria such as location, job type, and payment range.
-FN-13: The web app must provide a messaging system enabling real-time communication between users.
-FN-14: After a job or service is completed, the web app must allow users to rate and review to provide feedback on the quality of work.
-FN-15: The web app must provide secure payment integration using trusted payment gateways.
-FN-16: The web app should send notifications to users for job applications, messages, and other updates.
-FN-17: The web app should provide personalized recommendations based on user interactions and preferences.
-FN-18: The web app must ensure a user-friendly and accessible interface for all users.
-FN-19: The web app must provide AI integration to analyze user preferences and suggest suitable jobs or services.
-FN-20: The web app must provide an AI-powered chatbot to assist users in finding suitable jobs or services and answering their queries in real-time.
+•FN-05: The homepage shall provide a functionality for authenticated users to apply for jobs.
+
+•FN-06: The web app shall provide a dedicated services page accessible to all users.
+
+•FN-07: The web app shall provide a dedicated jobs page accessible to all users.
+
+•FN-08: The web app should provide a graphic interface on the jobs or services pages with a list that shows all the jobs related to the user.
+
+•FN-09: The web app should provide a profile page for the user or company.
+
+•FN-10: The web app should provide a component on the homepage that allows logged-in users to access their profile.
+
+•FN-11: The web app should provide a component on the homepage that allows non-logged-in users to access the login or registration page.
+
+•FN-12: The web app must provide search filters allowing users to narrow down their search based on criteria such as location, job type, and payment range.
+
+•FN-13: The web app must provide a messaging system enabling real-time communication between users.
+
+•FN-14: After a job or service is completed, the web app must allow users to rate and review to provide feedback on the quality of work.
+
+•FN-15: The web app must provide secure payment integration using trusted payment gateways.
+
+•FN-16: The web app should send notifications to users for job applications, messages, and other updates.
+
+•FN-17: The web app should provide personalized recommendations based on user interactions and preferences.
+
+•FN-18: The web app must ensure a user-friendly and accessible interface for all users.
+
+•FN-19: The web app must provide AI integration to analyze user preferences and suggest suitable jobs or services.
+
+•FN-20: The web app must provide an AI-powered chatbot to assist users in finding suitable jobs or services and answering their queries in real-time.
+
 ### 3.3 Usability requirements
 
+•US-01: The web app shall have a responsive design, ensuring a seamless experience on various devices such as desktops, tablets, and smartphones.
+
+•US-02: The web app shall provide intuitive navigation, allowing users to easily find job postings, services, and profile settings.
+
+•US-03: The web app shall implement a clean and modern user interface, minimizing cognitive load and enhancing user satisfaction.
+
+•US-04: The web app shall provide tooltips and contextual help to guide users through key features such as job posting and service applications.
+
+•US-05: The web app shall allow users to customize their dashboard, enabling them to prioritize their most frequently accessed features.
 
 ### 3.4 Performance requirements
 
+•PF-01: The web app shall load the homepage within 2 seconds under normal network conditions.
+
+•PF-02: The web app shall handle up to 500 simultaneous users without a degradation in performance.
+
+•PF-03: The web app shall process job applications and service postings in real-time, ensuring a response time of under 1 second.
+
+•PF-04: The web app shall maintain a 99.9% uptime, ensuring high availability for all users.
+
+•PF-05: The web app shall scale to handle peak loads during high-traffic periods, such as during job fairs or promotional events.
 
 ### 3.5 Logical database requirements
 
+•DB-01: The database shall have a "user" entity that represents both individual users and companies. This entity must store relevant attributes such as name, user type (individual or company), services offered, jobs posted, and preferences.
+
+•DB-02: The database shall maintain proper relationships between the "user," "job," and "service" entities to ensure correct associations of services offered and jobs posted with the corresponding users.
+
+•DB-03: The "user" entity shall support multiple roles, allowing a single user to both offer services and post jobs, with additional fields to efficiently manage these relationships.
+
+•DB-04: The database shall enforce referential integrity, ensuring that when a user is deleted, all associated jobs and services are either deleted or handled appropriately.
+
+•DB-05: The database shall include mechanisms to track the user's interaction history with jobs and services (such as applications submitted, services completed, etc.), which can be used to generate personalized recommendations through AI.
 
 ### 3.6 Design constraints
 
