@@ -84,6 +84,7 @@ the website must be able to handle parallel operations without compromising perf
 
 > Audit functions:
 
+The platform must include audit functions that allow tracking and logging of all activities performed in the system. This is crucial to maintain transparency and to comply with security and privacy regulations.
 
 ### 1.4 Definitions
 
