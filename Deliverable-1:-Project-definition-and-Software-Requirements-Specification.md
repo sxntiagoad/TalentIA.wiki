@@ -160,10 +160,19 @@ The TalentIA project is built using Django as the main framework, with PostgreSQ
 
 TalentIA addresses key challenges in the job market, including the difficulty job seekers face in finding opportunities that match their skills and the challenges employers face in identifying qualified candidates. Traditional job portals often fail to provide personalized recommendations, leading to inefficiencies and dissatisfaction. TalentIA solves these problems by using AI to match job seekers with roles appropriate to their skills and experience, and to connect employers with candidates that best fit their needs.
 
+
+
 ## 3. Specific requirements
 
 ### 3.1 External interfaces
 
+* __User registration form:__ Allows new users to create an account on the platform by entering basic information such as name, email, password, city and skills. This information is stored in a PostgreSQL database and validated in real time, ensuring that the process is fast and secure. The data entered is directly related to authentication and user profiles, and is presented in a web form with clearly labeled fields and a submit button.
+
+* __Job posting form:__ Aimed at companies. Through this, recruiters can post detailed offers, specifying the job title, description, skills required, location and salary range. This data is stored in the database, and job offers are immediately displayed on the platform. The interface is designed to be intuitive, with a dedicated section within the company dashboard and a workflow that facilitates the efficient posting of offers.
+
+* __Search engine:__ Allowing users to search for jobs and recruiters to search for candidates using specific keywords and filters. This search is dynamic, displaying results in real time and facilitating efficient navigation through the available options. 
+
+* __The resume upload interface:__ Allows users to upload their documents in PDF format, so that they can be viewed by recruiters. This upload process is fast and integrates directly into the user's profile, where resumes can be easily managed. This interface ensures that users can easily keep their professional documents up to date.
 
 ### 3.2 Functions
 •FN-01: The web app shall display job postings and available services without requiring user authentication.
