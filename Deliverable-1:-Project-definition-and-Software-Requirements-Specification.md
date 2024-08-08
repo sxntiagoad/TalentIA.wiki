@@ -111,6 +111,29 @@ Data security is a priority at TalentIA. The platform must implement strong secu
 TalentIA must be accessible to users with physical or cognitive disabilities. This includes the implementation of accessibility features, the user interface must be intuitive and easy to use to reduce the mental burden on all users, regardless of their technical capabilities.
 ### 1.4 Definitions
 
+* AI (Artificial Intelligence): The simulation of human intelligence in machines that are programmed to think, learn, and solve problems autonomously.
+
+* API (Application Programming Interface): A set of tools and protocols that allow different software applications to communicate with each other.
+
+* Bootstrap: A front-end framework used for developing responsive and mobile-first websites.
+
+* CSS (Cascading Style Sheets): A style sheet language used to describe the presentation of a document written in HTML or XML.
+
+* Django: A high-level Python web framework that encourages rapid development and clean, pragmatic design.
+
+* GDPR (General Data Protection Regulation): A regulation in EU law on data protection and privacy for individuals within the European Union and the European Economic Area.
+
+* GitHub: A web-based platform used for version control and collaboration that allows multiple developers to work on a project simultaneously.
+
+* HTML (Hypertext Markup Language): The standard markup language for creating web pages and web applications.
+
+* PostgreSQL: An advanced, open-source relational database management system known for its robustness and standards compliance.
+
+* SRS (Software Requirements Specification): A document that describes the software system to be developed, including its functionalities, limitations, and technical specifications.
+
+* UI (User Interface): The space where interactions between humans and machines occur, particularly the screens, buttons, and icons in software applications.
+
+* Bootstrap: A front-end framework used to create responsive and user-friendly web interfaces.
 
 ## 2. References
 
