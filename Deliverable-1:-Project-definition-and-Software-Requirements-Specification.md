@@ -136,7 +136,29 @@ TalentIA must be accessible to users with physical or cognitive disabilities. Th
 * Bootstrap: A front-end framework used to create responsive and user-friendly web interfaces.
 
 ## 2. References
+> Sample input/output formats:
 
+Input:
+- User Registration: the system will accept basic user information such as name, email, password, country and skills. This data will be stored in the PostgreSQL database.
+- Job Posting: Employers will enter job details including title, description, skills required, location and salary range. This information will be captured and stored for retrieval during searches.
+- Resume Upload: Users will be able to upload their resumes in PDF format, which will be stored in the database and linked to their profile.
+- Search Queries: Both employers and job seekers will be able to enter search criteria (e.g., job titles, skills) to find matches. The system will process these entries to provide relevant results.
+- Request to AI API: The system will send data (e.g., user profiles, job descriptions) to the AI API, which will return suggestions and matches based on the input data.
+
+Output:
+
+- Job Postings Listing: The output will include job postings that match the user's profile or search criteria, displayed in an organized list.
+- Profile Matches: For recruiters, the output will be a list of candidates whose profiles match the job requirements, sorted by relevance.
+- AI Suggestions: The AI system will return personalized job or candidate suggestions based on user input, displayed in a recommendations section.
+- System Notifications: The system will provide responses such as "Profile updated successfully" or "Job application submitted" as feedback to the user during various interactions.
+
+> Background information:
+
+The TalentIA project is built using Django as the main framework, with PostgreSQL as the database management system. The frontend is developed with HTML, CSS and Bootstrap, while Python handles the dynamic user interactions. The project will integrate AI through the ChatGPT 3.5 API for personalized job and candidate matching. Version control and collaboration are managed through GitHub.
+
+> Problems software is going to solve:
+
+TalentIA addresses key challenges in the job market, including the difficulty job seekers face in finding opportunities that match their skills and the challenges employers face in identifying qualified candidates. Traditional job portals often fail to provide personalized recommendations, leading to inefficiencies and dissatisfaction. TalentIA solves these problems by using AI to match job seekers with roles appropriate to their skills and experience, and to connect employers with candidates that best fit their needs.
 
 ## 3. Specific requirements
 
