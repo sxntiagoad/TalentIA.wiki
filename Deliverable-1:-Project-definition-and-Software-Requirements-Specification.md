@@ -24,8 +24,18 @@
 ## 1. Introduction
 
 ### 1.1 Purpose
+The purpose of the project "TalentIA" is to create a web application that facilitates the connection between job seekers and employers by leveraging AI technology.
 
+The main objective for which we are creating this website is due to the lack of experience that many people have when going out into the working world, we want that through our service different people and students can have the option to participate in small projects or different jobs which provide experience so that when going out into the working world have the experience of having been able to participate in a project or have experience having worked in a company or provide a service.
 ### 1.2 Scope
+> a) Software Product(s):
+
+TalentIA ia a web application that facilitates the connection between job seekers and employers by leveraging AI.
+
+> b) What the Software Product(s) will do:
+
+The service will offer an easy to use interactive interface, where you will find two ways to register or login where one will be for a company profile that will be responsible for posting job offers and will have a recruiter who will be responsible for the process of recruiting employees, the other profile will be for a user who can upload your resume, skills, knowledge that may have this in different fields or previous experience that has this. The user will have the ability to send their application to different companies or post their service.
+
 
 ### 1.3 Product overview
 
