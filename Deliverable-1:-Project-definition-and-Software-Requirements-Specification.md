@@ -28,15 +28,15 @@ The purpose of the project "TalentIA" is to create a web application that facili
 
 The main objective for which we are creating this website is due to the lack of experience that many people have when going out into the working world, we want that through our service different people and students can have the option to participate in small projects or different jobs which provide experience so that when going out into the working world have the experience of having been able to participate in a project or have experience having worked in a company or provide a service.
 ### 1.2 Scope
-> a) Software Product(s):
+> Software Product(s):
 
 TalentIA ia a web application that facilitates the connection between job seekers and employers by leveraging AI.
 
-> b) What the Software Product(s) will do:
+> What the Software Product(s) will do:
 
 The service will offer an easy to use interactive interface, where you will find two ways to register or login where one will be for a company profile that will be responsible for posting job offers and will have a recruiter who will be responsible for the process of recruiting employees, the other profile will be for a user who can upload your resume, skills, knowledge that may have this in different fields or previous experience that has this. The user will have the ability to send their application to different companies or post their service.
 
-> c) Application of the Software Being Specified:
+> Application of the Software Being Specified:
 * Relevant Benefits:
 TalentIA will provide several significant benefits. For job seekers, it will provide access to a wide range of job opportunities. It will help users gain valuable experience by participating in real projects and jobs, thus enhancing their resumes and increasing their employability. For employers, TalentIA will offer a more efficient hiring process by using AI algorithms to ensure that job postings reach the most relevant candidates, thereby reducing the time and effort needed to hire and increasing the likelihood of finding the right talent. Both groups will benefit from increased satisfaction due to better job-to-candidate matching, leading to more successful and lasting employment relationships.
 * Objectives:
@@ -45,7 +45,7 @@ Develop a user-friendly web application that simplifies the job search and recru
 * Goal:
 The objective is to create better and better professionals who can be better trained and prepared to enter the labor market, or if they are already in it, to acquire other experiences to be able to apply for better jobs, and we also think of the role of the company to facilitate the employability processes.
 
-> d) Consistency with Higher-Level Specifications:
+> Consistency with Higher-Level Specifications:
 
 TalentIA is designed to be consistent with the general principles and objectives of the information technology and human resources industry. The application is aligned with best practices in terms of accessibility, usability and security. The use of artificial intelligence for job and candidate matching is based on proven algorithms and machine learning techniques that respect data privacy and ethics. In addition, TalentIA conforms to local and international rules and regulations related to recruitment, ensuring a safe and fair environment for all users. The platform also integrates effectively with other tools and systems used by companies and job seekers, ensuring a seamless and uninterrupted experience.
 
@@ -67,6 +67,22 @@ Job seekers: This group includes students, recent graduates, freelancers, and pr
 Employers: This group is comprised of recruiters. Employers using TalentIA may have a wide range of technical skills, from those with advanced experience using digital recruiting tools to those who are less familiar with these technologies. These users are likely to have a more direct focus on functionality, seeking efficiencies in posting job openings, reviewing candidates, and managing the hiring process. 
 
 #### 1.3.4 Limitations
+> Regulatory policies:
+
+TalentIA shall comply with local and international rules and regulations related to data protection, privacy, and employment, such as GDPR in Europe or personal data protection laws in Colombia. 
+> Hardware limitations:
+
+The platform must be accessible from a wide range of devices, including desktop computers, laptops, tablets, and smartphones. Hardware limitations include the need for the system to be light enough to operate on devices with limited processing and memory capabilities.
+
+> Interfaces to other applications:
+
+It will need to be integrated with external applications such as human resources management systems, videoconferencing platforms for interviews and different tools that can facilitate the recruitment process.
+
+> Parallel operation:
+
+the website must be able to handle parallel operations without compromising performance or reliability. This includes the ability to manage multiple user sessions, posting job openings, and reviewing candidate profiles simultaneously without causing delays or system failures.
+
+> Audit functions:
 
 
 ### 1.4 Definitions
