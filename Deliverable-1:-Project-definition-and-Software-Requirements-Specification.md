@@ -264,4 +264,4 @@ TalentIA addresses key challenges in the job market, including the difficulty jo
 
 
 ## 5. Project management
-
+[GitHub Respository](https://github.com/sxntiagoad/TalentIA)
