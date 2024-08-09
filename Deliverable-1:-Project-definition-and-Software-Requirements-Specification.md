@@ -253,7 +253,12 @@ TalentIA addresses key challenges in the job market, including the difficulty jo
 •DB-05: The database shall include mechanisms to track the user's interaction history with jobs and services (such as applications submitted, services completed, etc.), which can be used to generate personalized recommendations through AI.
 
 ### 3.6 Design constraints
-
+- The system must be compatible with different web browsers, this implies the use of web technologies such as Bootstrap to ensure a consistent user experience across all platforms.
+- Integration with the ChatGPT 3.5 API should be seamless and efficient, allowing artificial intelligence functionalities, such as candidate and job recommendation, to operate in real-time
+- The database design must be able to handle an increase in the number of users and transactions without compromising the speed and stability of the system.
+- Information security is paramount. The application must comply with international data protection regulations.
+- The code must be modular, well documented and follow Django and Python development best practices.
+-The use of external libraries and tools, such as Django, Postgres and Bootstrap, must be well managed, using stable versions.
 
 ## 4. Video
 
