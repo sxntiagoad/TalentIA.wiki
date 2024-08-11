@@ -32,10 +32,10 @@ I am going to start researching different technological tools that could be usef
   <summary>Click here to expand more information</summary>
 
 ### 1. What work did you complete last week?
-
+Last week I was doing some of the requirements that we are going to use in the project.
 
 ### 2. Did you face any problems?
-
+Fortunately, i did not.
 ### 3. What do you have planned for this week?
-
+For this week I want to help complete the project requirements and help make the domino model.
 </details>
