@@ -1,4 +1,7 @@
 # Nicolas Rico
+<details>
+  <summary>Click here to expand more information</summary>
+
 ### 1. What work did you complete last week?
 Last week we discussed about the different themes and ideas that could be used for the choice of the project, we also made the product vision and the product vision board.
 
@@ -8,13 +11,32 @@ Sure, we had different problems mostly when it came to the choice of the project
 ### 3. What do you have planned for this week?
 For this week we have planned to do the research about the different requirements that our project may have and make the documentation on GitHub.
 
+</details>
+
+
 # Santiago Alvarez
+<details>
+  <summary>Click here to expand more information</summary>
+
 ### 1. What work did you complete last week?
 First week we talked about all ideas that each member group had, and we complete the PV and PVB to better visualize what project will be.
 
 ### 2. Did you face any problems?
 Yes, we had to decide between many ideas, but we analize all the factors that could be a problem in a future, and what should be the best project to learn more.
+### 3. What do you have planned for this week?
+For this week we have planned to do the research about the different requirements that our project may have and make the documentation on GitHub.
 
+</details>
+
+# Kenia Toscano
+<details>
+  <summary>Click here to expand more information</summary>
+
+### 1. What work did you complete last week?
+
+
+### 2. Did you face any problems?
 
 ### 3. What do you have planned for this week?
-Start with requirements planning and all github setup.
+
+</details>
