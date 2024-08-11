@@ -18,11 +18,13 @@ This week I plan to meet with my group to begin to develop and organize the form
   <summary>Click here to expand more information</summary>
 
 ### 1. What work did you complete last week?
-
+Fix and organize all wiki and repository aspects.
 
 ### 2. Did you face any problems?
+Yes, we're learning to work in group, so sometimes one want to do everything, or each one had their own opinions and ideas, so we talk a lot about that for improve our work in groups.
 
 ### 3. What do you have planned for this week?
+We are excited for begin the development, so we are installing all the technologies, and initializing it in the project.
 
 </details>
 
