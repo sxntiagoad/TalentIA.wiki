@@ -24,7 +24,7 @@ Fix and organize all wiki and repository aspects.
 Yes, we're learning to work in group, so sometimes one want to do everything, or each one had their own opinions and ideas, so we talk a lot about that for improve our work in groups.
 
 ### 3. What do you have planned for this week?
-We are excited for begin the development, so we are installing all the technologies, and initializing it in the project.
+We've planned for this week complete the whole deliverable 1.
 
 </details>
 
