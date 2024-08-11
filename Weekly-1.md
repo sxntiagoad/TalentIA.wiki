@@ -10,7 +10,11 @@ For this week we have planned to do the research about the different requirement
 
 # Santiago Alvarez
 ### 1. What work did you complete last week?
+First week we talked about all ideas that each member group had, and we complete the PV and PVB to better visualize what project will be.
 
 ### 2. Did you face any problems?
+Yes, we had to decide between many ideas, but we analize all the factors that could be a problem in a future, and what should be the best project to learn more.
+
 
 ### 3. What do you have planned for this week?
+Start with requirements planning and all github setup.
