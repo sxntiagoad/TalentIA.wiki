@@ -40,4 +40,5 @@ Retrospective
 2. [Product Vision](https://github.com/sxntiagoad/TalentIA/wiki/Vision-Board)
 3. [Domain Model](https://github.com/sxntiagoad/TalentIA/wiki/Domain-Model)
 4. [Requirements statement](https://github.com/sxntiagoad/TalentIA/wiki/Requirements-statement)
+5. [High Level Design](https://github.com/sxntiagoad/TalentIA/wiki/High-Level-Design)
 
