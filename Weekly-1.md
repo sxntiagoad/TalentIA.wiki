@@ -33,10 +33,10 @@ For this week we have planned to do the research about the different requirement
   <summary>Click here to expand more information</summary>
 
 ### 1. What work did you complete last week?
-
+Last week, I completed the creation and planning of the product vision board and the product vision
 
 ### 2. Did you face any problems?
-
+ I faced some challenges in defining the product vision, mainly aligning team expectations with project needs
 ### 3. What do you have planned for this week?
 
 </details>
