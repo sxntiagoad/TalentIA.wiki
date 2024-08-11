@@ -19,11 +19,13 @@ I am going to start researching different technological tools that could be usef
   <summary>Click here to expand more information</summary>
 
 ### 1. What work did you complete last week?
-
+Last week i work on definition of requirements.
 
 ### 2. Did you face any problems?
+Maybe organizing our roles.
 
 ### 3. What do you have planned for this week?
+Analize new technologies and learn about them.
 
 </details>
 
