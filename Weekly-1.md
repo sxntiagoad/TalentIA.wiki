@@ -38,5 +38,5 @@ Last week, I completed the creation and planning of the product vision board and
 ### 2. Did you face any problems?
  I faced some challenges in defining the product vision, mainly aligning team expectations with project needs
 ### 3. What do you have planned for this week?
-
+This week I plan to meet with my colleagues to define some of the project requirements.
 </details>
