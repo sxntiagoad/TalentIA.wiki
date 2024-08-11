@@ -9,7 +9,7 @@ Last week I finished making the domain model and registered it in the wiki.
 Having several technologies that could be implemented mainly in the frontend of the project, I was researching which would be the best to use in our project and this took me quite some time
 
 ### 3. What do you have planned for this week?
-This week I plan to meet with my group to begin to develop and organize the format for deliverable 1.
+This week I plan to meet with my group to begin to develop and organize the format for deliverable 1 and upload some of the requirements to the backlog.
 </details>
 
 
