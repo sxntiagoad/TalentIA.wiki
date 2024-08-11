@@ -30,10 +30,10 @@ For this week I plan to start with some requirements to be implemented in the pr
   <summary>Click here to expand more information</summary>
 
 ### 1. What work did you complete last week?
-
+Last week I started with elevator pitch planning and high-level design. 
 
 ### 2. Did you face any problems?
-
+I did not have any problem.
 ### 3. What do you have planned for this week?
-
+By this week I plan to finish the high-level design and complete deliverable 1.
 </details>
