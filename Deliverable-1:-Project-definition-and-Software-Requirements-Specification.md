@@ -55,7 +55,7 @@ TalentIA is designed to be consistent with the general principles and objectives
 #### 1.3.1 Product perspective
 TalentIA will be developed using a set of modern tools and technologies that will ensure functionality, scalability and ease of use. The backend of the application will be based on Django, a robust Python framework, which will allow the creation of a robust and efficient system to manage the site's operations. The database will be handled by PostgreSQL, which will provide secure and scalable storage for user, company and job posting information.
 
-The frontend of the application will be built using HTML, CSS and Bootstrap, ensuring an attractive and responsive user interface that works well on mobile and desktop devices. GitHub will be used for version control and collaboration between developers, facilitating code management and change tracking.
+The frontend of the application will be built using HTML, CSS and Bootstrap, React ensuring an attractive and responsive user interface that works well on mobile and desktop devices. GitHub will be used for version control and collaboration between developers, facilitating code management and change tracking.
 
 In addition, the ChatGPT 3.5 API will be integrated to enhance the user experience, providing personalized recommendations, automated responses and assistance during the job search and recruitment process. The use of these technologies together will allow the creation of an efficient, modern platform aligned with user expectations and industry standards.
 #### 1.3.2 Product functions
@@ -116,6 +116,8 @@ TalentIA must be accessible to users with physical or cognitive disabilities. Th
 
 * API (Application Programming Interface): A set of tools and protocols that allow different software applications to communicate with each other.
 
+* React: A JavaScript library for building user interfaces, particularly single-page applications where data changes over time
+
 * Bootstrap: A front-end framework used for developing responsive and mobile-first websites.
 
 * CSS (Cascading Style Sheets): A style sheet language used to describe the presentation of a document written in HTML or XML.
@@ -155,7 +157,7 @@ Output:
 
 > Background information:
 
-The TalentIA project is built using Django as the main framework, with PostgreSQL as the database management system. The frontend is developed with HTML, CSS and Bootstrap, while Python handles the dynamic user interactions. The project will integrate AI through the ChatGPT 3.5 API for personalized job and candidate matching. Version control and collaboration are managed through GitHub.
+The TalentIA project is built using Django as the main framework, with PostgreSQL as the database management system. The frontend is developed with HTML, CSS, React and Bootstrap, while Python handles the dynamic user interactions. The project will integrate AI through the ChatGPT 3.5 API for personalized job and candidate matching. Version control and collaboration are managed through GitHub.
 
 > Problems software is going to solve:
 
@@ -253,7 +255,7 @@ TalentIA addresses key challenges in the job market, including the difficulty jo
 •DB-05: The database shall include mechanisms to track the user's interaction history with jobs and services (such as applications submitted, services completed, etc.), which can be used to generate personalized recommendations through AI.
 
 ### 3.6 Design constraints
-- The system must be compatible with different web browsers, this implies the use of web technologies such as Bootstrap to ensure a consistent user experience across all platforms.
+- The system must be compatible with different web browsers, this implies the use of web technologies such as React and Bootstrap to ensure a consistent user experience across all platforms.
 - Integration with the ChatGPT 3.5 API should be seamless and efficient, allowing artificial intelligence functionalities, such as candidate and job recommendation, to operate in real-time
 - The database design must be able to handle an increase in the number of users and transactions without compromising the speed and stability of the system.
 - Information security is paramount. The application must comply with international data protection regulations.
