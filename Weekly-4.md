@@ -17,11 +17,13 @@ For this week I plan to start with some requirements to be implemented in the pr
   <summary>Click here to expand more information</summary>
 
 ### 1. What work did you complete last week?
-
+We were taught about django, and git.
 
 ### 2. Did you face any problems?
+No.
 
 ### 3. What do you have planned for this week?
+We are excited for begin the development, so we are installing all the technologies, and initializing it in the project.
 
 </details>
 
