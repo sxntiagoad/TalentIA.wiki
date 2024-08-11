@@ -3,7 +3,7 @@
   <summary>Click here to expand more information</summary>
 
 ### 1. What work did you complete last week?
-Last week we discussed about the different themes and ideas that could be used for the choice of the project, we also made the product vision and the product vision board.
+Last week we discussed about the different themes and ideas that could be used for the choice of the project.
 
 ### 2. Did you face any problems?
 Sure, we had different problems mostly when it came to the choice of the project since we had the idea from the beginning but we were not so sure if it was an easy idea to develop, but we decided to take the risk.
