@@ -1,3 +1,4 @@
+###Nicolas Rico
 ### 1. What work did you complete last week?
 Last week we discussed about the different themes and ideas that could be used for the choice of the project, we also made the product vision and the product vision board.
 
@@ -6,3 +7,10 @@ Sure, we had different problems mostly when it came to the choice of the project
 
 ### 3. What do you have planned for this week?
 For this week we have planned to do the research about the different requirements that our project may have and make the documentation on GitHub.
+
+###Santiago Alvarez
+### 1. What work did you complete last week?
+
+### 2. Did you face any problems?
+
+### 3. What do you have planned for this week?
