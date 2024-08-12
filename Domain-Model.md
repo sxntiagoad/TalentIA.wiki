@@ -1,1 +1,2 @@
-![image](https://github.com/user-attachments/assets/d144e4b7-b82f-4048-ad09-f8597cdc156c)
+
+![Diagrama_de_dominio_TalentIA_coreccion drawio](https://github.com/user-attachments/assets/8004a532-e0ac-47a2-8e09-3b7964deaf56)
