@@ -263,7 +263,7 @@ TalentIA addresses key challenges in the job market, including the difficulty jo
 -The use of external libraries and tools, such as Django, Postgres and Bootstrap, must be well managed, using stable versions.
 
 ## 4. Video
-
+https://www.youtube.com/watch?v=y7nW1GnXmkw
 
 ## 5. Project management
 [GitHub Respository](https://github.com/sxntiagoad/TalentIA)
