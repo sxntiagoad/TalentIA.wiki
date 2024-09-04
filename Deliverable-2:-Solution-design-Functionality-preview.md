@@ -14,6 +14,13 @@ The component diagram outlines the key modules and their interactions within the
 
 ## 1.3. Data Model
 ![DataModel](https://github.com/user-attachments/assets/71c725ad-b820-436f-9303-b1e76ea0dce2)
+Our system employs a comprehensive data model to facilitate seamless interactions between users, companies, and services within the platform. At the core, each user has a detailed profile encompassing personal information, role, location, language preferences, and associated categories of expertise or interest. Companies also maintain profiles containing essential details, such as contact information, location, and associated categories, enabling them to efficiently manage and advertise job opportunities.
+
+The model supports the creation and management of services offered by users, categorized hierarchically into categories, subcategories, and nested categories, ensuring precise matching with user needs. Job listings are similarly organized, with details about the job requirements, salary, availability, and location, ensuring that companies can effectively connect with the right candidates.
+
+Applications are tracked in the system, recording the interaction between users and job postings, including application status and the date applied, allowing for a streamlined hiring process. Recruiters, linked to companies, are also part of the model, ensuring that job postings are managed efficiently.
+
+Overall, this data model is designed to optimize the interaction between users, companies, and services, ensuring that the right opportunities are matched with the right candidates in a structured and organized manner.
 
 
 ## 2. Mockups
