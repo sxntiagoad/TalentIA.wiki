@@ -15,7 +15,7 @@ Weekly meetings
 4. [Weekly 4: 2024-02-22](https://github.com/sxntiagoad/TalentIA/wiki/Weekly-4)
 5. [Weekly 5: 2024-02-27](https://github.com/sxntiagoad/TalentIA/wiki/Weekly-5)
 6. [Weekly 6: 2024-03-05](https://github.com/sxntiagoad/TalentIA/wiki/Weekly-6)
-7. [Weekly 7: 2024-03-11](#)
+7. [Weekly 7: 2024-03-11](https://github.com/sxntiagoad/TalentIA/wiki/Weekly-7)
 8. [Weekly 8: 2024-03-19](#)
 9. [Weekly 9: 2024-04-04](#)
 10. [Weekly 10: 2024-04-11](#)
