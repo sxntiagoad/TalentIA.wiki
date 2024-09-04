@@ -1,7 +1,7 @@
 ## Deliverables
 
 1. [Deliverable 1: Project definition and Software Requirements Specification](https://github.com/sxntiagoad/TalentIA/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
-2. [Deliverable 2: Solution design and Functionality preview](#)
+2. [Deliverable 2: Solution design and Functionality preview](https://github.com/sxntiagoad/TalentIA/wiki/Deliverable-2:-Solution-design-Functionality-preview)
 3. [Deliverable 3: MVP](#)
 4. [Deliverable 4: MVP + Documentation](#)
 
