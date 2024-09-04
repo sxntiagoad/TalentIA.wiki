@@ -39,7 +39,7 @@ Retrospective
 3. [Domain Model](https://github.com/sxntiagoad/TalentIA/wiki/Domain-Model)
 4. [Requirements statement](https://github.com/sxntiagoad/TalentIA/wiki/Requirements-statement)
 5. [High Level Design](https://github.com/sxntiagoad/TalentIA/wiki/High-Level-Design)
-6.
-7.
-8.
+6. [Deployment-Diagram](https://github.com/sxntiagoad/TalentIA/wiki/Deployment-Diagram)
+7. [Component Diagram](https://github.com/sxntiagoad/TalentIA/wiki/Component-Diagram)
+8. [Data Model](https://github.com/sxntiagoad/TalentIA/wiki/Data-Model)
 ## Templates
