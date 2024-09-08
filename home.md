@@ -1,5 +1,3 @@
-# Welcome to the TalentIA wiki!
-
 ## Deliverables
 
 1. [Deliverable 1: Project definition and Software Requirements Specification](https://github.com/sxntiagoad/TalentIA/wiki/Deliverable-1:-Project-definition-and-Software-Requirements-Specification)
@@ -15,10 +13,10 @@ Weekly meetings
 2. [Weekly 2: 2024-02-07](https://github.com/sxntiagoad/TalentIA/wiki/Weekly-2)
 3. [Weekly 3: 2024-02-12](https://github.com/sxntiagoad/TalentIA/wiki/Weekly-3)
 4. [Weekly 4: 2024-02-22](https://github.com/sxntiagoad/TalentIA/wiki/Weekly-4)
-5. [Weekly 5: 2024-02-27](#)
-6. [Weekly 6: 2024-03-05](#)
-7. [Weekly 7: 2024-03-11](#)
-8. [Weekly 8: 2024-03-19](#)
+5. [Weekly 5: 2024-02-27](https://github.com/sxntiagoad/TalentIA/wiki/Weekly-5)
+6. [Weekly 6: 2024-03-05](https://github.com/sxntiagoad/TalentIA/wiki/Weekly-6)
+7. [Weekly 7: 2024-03-11](https://github.com/sxntiagoad/TalentIA/wiki/Weekly-7)
+8. [Weekly 8: 2024-03-19](https://github.com/sxntiagoad/TalentIA/wiki/Weekly-8)
 9. [Weekly 9: 2024-04-04](#)
 10. [Weekly 10: 2024-04-11](#)
 11. [Weekly 11: 2024-04-16](#)
@@ -41,4 +39,7 @@ Retrospective
 3. [Domain Model](https://github.com/sxntiagoad/TalentIA/wiki/Domain-Model)
 4. [Requirements statement](https://github.com/sxntiagoad/TalentIA/wiki/Requirements-statement)
 5. [High Level Design](https://github.com/sxntiagoad/TalentIA/wiki/High-Level-Design)
-
+6. [Deployment-Diagram](https://github.com/sxntiagoad/TalentIA/wiki/Deployment-Diagram)
+7. [Component Diagram](https://github.com/sxntiagoad/TalentIA/wiki/Component-Diagram)
+8. [Data Model](https://github.com/sxntiagoad/TalentIA/wiki/Data-Model)
+## Templates
