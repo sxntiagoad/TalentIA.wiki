@@ -25,6 +25,14 @@ Overall, this data model is designed to optimize the interaction between users, 
 
 ## 2. Mockups
 
+![Imagen de WhatsApp 2024-09-04 a las 18 38 15_185fbc7f](https://github.com/user-attachments/as
+![Imagen de WhatsApp 2024-09-04 a las 18 38 15_67b47e18](https://github.com/user-attachments/assets/3869ad7a-5100-41d2-aa58-1ec52254c5f2)
+![Imagen de WhatsApp 2024-09-04 a las 18 38 14_87cc391c](https://github.com/user-attachments/assets/11d693e5-1af6-4af8-b32f-4b2b88eb3f1f)
+![Imagen de WhatsApp 2024-09-04 a las 18 38 13_30556148](https://github.com/user-attachments/assets/e61262ff-414a-4bd4-90c1-5b01ee341030)
+![Imagen de WhatsApp 2024-09-04 a las 16 05 37_cfb7c3d1](https://github.com/user-attachments/assets/a95d629a-238e-44c5-8c5c-5aa1f3fe4f23)
+![Imagen de WhatsApp 2024-09-04 a las 18 38 15_185fbc7f](https://github.com/user-attachments/assets/2006a083-4c6d-4496-97f8-ddd91a327446)
+
+
 ## 3. Repository
 [GitHub Respository](https://github.com/sxntiagoad/TalentIA)
 
