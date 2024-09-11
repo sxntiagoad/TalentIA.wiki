@@ -1,7 +1,7 @@
  # 1. Architecture & Data
 
 ## 1.1. Deployment Diagram
-![image](https://github.com/user-attachments/assets/3b317f25-30e0-4e22-9591-93fc1a576aea)
+![image](https://github.com/user-attachments/assets/5dbe303c-d2fa-4aa8-9e69-802086b65fb3)
 
 The deployment diagram illustrates the components and execution environments of our web application. The application runs on a server that uses Windows as its operating system and relies on Django and React + Vite frameworks. The backend is implemented using Python, while the frontend leverages HTML, CSS, and JavaScript. External libraries are managed through requirements.txt. The application includes components such as authentication, Jobs, Services, Communications, user, and Company, all stored in an SQLite3 database. Clients access the application via browsers on devices running Windows, MacOS, or Linux, connecting through HTTP. The system also integrates with external devices like Tailwind CSS and the Gemini server via HTTP.
 
