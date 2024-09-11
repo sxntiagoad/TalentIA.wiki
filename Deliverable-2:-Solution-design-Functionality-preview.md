@@ -14,6 +14,7 @@ The component diagram outlines the key modules and their interactions within the
 
 ## 1.3. Data Model
 ![image](https://github.com/user-attachments/assets/69a22dbc-a40b-4268-8ad5-2bfabb0d2032)
+https://drive.google.com/file/d/18N7o34Amq9jGcvgVlJgy-pHAjZp3PHJS/view?usp=sharing 
 
 Our system employs a comprehensive data model to facilitate seamless interactions between users, companies, and services within the platform. At the core, each user has a detailed profile encompassing personal information, role, location, language preferences, and associated categories of expertise or interest. Companies also maintain profiles containing essential details, such as contact information, location, and associated categories, enabling them to efficiently manage and advertise job opportunities.
 
