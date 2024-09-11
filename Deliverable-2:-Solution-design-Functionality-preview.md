@@ -13,7 +13,8 @@ The deployment diagram illustrates the components and execution environments of 
 The component diagram outlines the key modules and their interactions within the web application. The system's main components include Authentication for user access management, User/Companies for profile management, Jobs and Services for managing job postings and services offered, respectively. Additionally, the diagram highlights the use of an AI module for analyzing prompts, a Chatbot for user interaction, and a Recommendation system that compares data between entities to suggest relevant services or jobs. The flow of information is facilitated through user sessions, where users can log in, register, send prompts, and manage their profiles. The components are connected, allowing the system to efficiently handle CRUD operations and provide recommendations.
 
 ## 1.3. Data Model
-![image](https://github.com/user-attachments/assets/69a22dbc-a40b-4268-8ad5-2bfabb0d2032)
+![modelodedatosTalentia drawio (1)](https://github.com/user-attachments/assets/5a8e469f-1a59-4e8b-a513-8d6fa9cba0be)
+
 https://drive.google.com/file/d/18N7o34Amq9jGcvgVlJgy-pHAjZp3PHJS/view?usp=sharing 
 
 Our system employs a comprehensive data model to facilitate seamless interactions between users, companies, and services within the platform. At the core, each user has a detailed profile encompassing personal information, role, location, language preferences, and associated categories of expertise or interest. Companies also maintain profiles containing essential details, such as contact information, location, and associated categories, enabling them to efficiently manage and advertise job opportunities.
