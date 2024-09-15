@@ -1,2 +1,3 @@
-![image](https://github.com/user-attachments/assets/30f9cf57-be92-4d05-91e0-f1ec94ec85ef)
+
+![DiagramaComponentes (1)](https://github.com/user-attachments/assets/887ba0f2-1db9-4ea7-9b2f-f7f862e0841a)
 The component diagram outlines the key modules and their interactions within the web application. The system's main components include Authentication for user access management, User/Companies for profile management, Jobs and Services for managing job postings and services offered, respectively. Additionally, the diagram highlights the use of an AI module for analyzing prompts, a Chatbot for user interaction, and a Recommendation system that compares data between entities to suggest relevant services or jobs. The flow of information is facilitated through user sessions, where users can log in, register, send prompts, and manage their profiles. The components are connected, allowing the system to efficiently handle CRUD operations and provide recommendations.
