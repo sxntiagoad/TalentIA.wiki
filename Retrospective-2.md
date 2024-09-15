@@ -1,0 +1,6 @@
+### 1. What should we keep doing (best practices)?
+We should continue developing requirements quickly and efficiently, as we have been able to do so with just two team members actively participating. This demonstrates our ability to work effectively under pressure and maintain a high level of productivity.
+### 2. What should we start doing (process improvements)?
+We should improve our communication within the team to ensure everyone is on the same page. Additionally, we should encourage all team members to participate in coding tasks. This includes involving our third teammate more in the practical aspects of programming and the development of requirements.
+### 3. What should we stop doing (process problems and bottlenecks)?
+We should stop relying on only two team members for the majority of the coding work. This approach reduces our overall efficiency and speed in developing the project. By ensuring that all team members, including our third teammate, contribute to the coding and development tasks, we can distribute the workload more evenly and improve our overall productivity.
