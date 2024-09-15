@@ -1,4 +1,16 @@
- # 1. Architecture & Data
+# Table of Contents
+
+# Table of Contents
+
+1. [Architecture & Data](#1-architecture--data)
+   1. [Deployment Diagram](#11-deployment-diagram)
+   2. [Component Diagram](#12-component-diagram)
+   3. [Data Model](#13-data-model)
+2. [Mockups](#2-mockups)
+3. [Repository](#3-repository)
+4. [Video](#4-video)
+
+# 1. Architecture & Data
 
 ## 1.1. Deployment Diagram
 ![image](https://github.com/user-attachments/assets/5dbe303c-d2fa-4aa8-9e69-802086b65fb3)
