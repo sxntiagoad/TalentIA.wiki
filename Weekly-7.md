@@ -1,7 +1,10 @@
 # Nicolas Rico
-
-
-
+### 1. What work did you complete last week?
+Last week, we completed several important diagrams, including the deployment diagram, the component diagram, and the data model. All these diagrams were documented in the project wiki.
+### 2. Did you face any problems?
+We didn’t face any significant problems, although there were some minor challenges in coordinating the different models and ensuring all team members were aligned
+### 3. What do you have planned for this week?
+This week, I plan to start developing the requirements set for the second delivery, ensuring that all necessary functionalities are implemented and working correctly
 # Santiago Alvarez
 
 
