@@ -28,7 +28,7 @@ Weekly meetings
 Retrospective
 
 1. [Retrospective 1](https://github.com/sxntiagoad/TalentIA/wiki/Retrospective-1#)
-2. [Retrospective 2](#)
+2. [Retrospective 2](https://github.com/sxntiagoad/TalentIA/wiki/Retrospective-2)
 3. [Retrospective 3](#)
 4. [Retrospective 4](#)
 
@@ -42,4 +42,3 @@ Retrospective
 6. [Deployment-Diagram](https://github.com/sxntiagoad/TalentIA/wiki/Deployment-Diagram)
 7. [Component Diagram](https://github.com/sxntiagoad/TalentIA/wiki/Component-Diagram)
 8. [Data Model](https://github.com/sxntiagoad/TalentIA/wiki/Data-Model)
-## Templates
