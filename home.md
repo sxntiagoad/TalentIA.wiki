@@ -42,3 +42,4 @@ Retrospective
 6. [Deployment-Diagram](https://github.com/sxntiagoad/TalentIA/wiki/Deployment-Diagram)
 7. [Component Diagram](https://github.com/sxntiagoad/TalentIA/wiki/Component-Diagram)
 8. [Data Model](https://github.com/sxntiagoad/TalentIA/wiki/Data-Model)
+9. [Mockups]()
