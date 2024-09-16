@@ -7,8 +7,12 @@ I did not face any significant issues, although there were some minor challenges
 This week, I plan to work on optimizing system performance, implementing new features requested by users, and continuing to review and fix bugs to ensure the quality of the project.
 # Santiago Alvarez
 
-
-
+### 1. What work did you complete last week?
+Developed the endpoints and logic in the backend.
+### 2. Did you face any problems?
+Yes, issues with serializer from all the models, and it generates issues when i try to do a post request.
+### 3. What do you have planned for this week?
+This week, i want to improve the UI.
 
 # Kenia Toscano
 
