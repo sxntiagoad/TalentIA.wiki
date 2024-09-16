@@ -6,9 +6,12 @@ I didn’t encounter any major problems, but there were some minor challenges in
 ### 3. What do you have planned for this week?
 This week, I plan to start developing the requirements set for the second delivery, ensuring that all necessary functionalities are implemented and working correctly.
 # Santiago Alvarez
-
-
-
+### 1. What work did you complete last week?
+I just put the UI for the chatbot and some aspects of whole project/
+### 2. Did you face any problems?
+No.
+### 3. What do you have planned for this week?
+I plan to develop the search functionality.
 # Kenia Toscano
 ### 1. What work did you complete last week?
 
