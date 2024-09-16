@@ -7,7 +7,12 @@ We didn’t face any significant problems, although there were some minor challe
 This week, I plan to start developing the requirements set for the second delivery, ensuring that all necessary functionalities are implemented and working correctly
 # Santiago Alvarez
 
-
+### 1. What work did you complete last week?
+Last week, i was developed code for the front-end about the pages of categories, subcategories, and nested categories.
+### 2. Did you face any problems?
+Really no.
+### 3. What do you have planned for this week?
+Fix some issues and, start to implement the chatbot.
 
 # Kenia Toscano
 ### 1. What work did you complete last week?
