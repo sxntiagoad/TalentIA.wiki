@@ -7,11 +7,11 @@ I faced some challenges with the chatbot, specifically in making it work correct
 This week, I plan to continue developing the remaining requirements for the second deliverable, ensuring all functionalities are implemented and working correctly.
 # Santiago Alvarez
 ### 1. What work did you complete last week?
-
+I complete the search functionality, and we add another pages to improve all the UI.
 ### 2. Did you face any problems?
-
+I faced problems with the algorithm for search.
 ### 3. What do you have planned for this week?
-
+Implement login, register, and logout.
 # Kenia Toscano
 ### 1. What work did you complete last week?
 Finished and presented the elevator pitch along with the corresponding presentation.
