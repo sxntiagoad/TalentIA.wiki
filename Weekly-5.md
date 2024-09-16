@@ -4,7 +4,17 @@
 
 # Santiago Alvarez
 
+### 1. What work did you complete last week?
 
+Started with the development for the backend.
+
+### 2. Did you face any problems?
+
+Yes, we used a postgreSQL database, but we finally decided to use sqlite for its simplicity
+
+### 3. What do you have planned for this week?
+
+Plan an strategy to develop code in group, and divide tasks following the requirements
 
 # Kenia Toscano
 
