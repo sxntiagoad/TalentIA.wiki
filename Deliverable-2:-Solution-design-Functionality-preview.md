@@ -50,3 +50,4 @@ Overall, this data model is designed to optimize the interaction between users, 
 [GitHub Respository](https://github.com/sxntiagoad/TalentIA)
 
 ## 4. Video
+https://www.youtube.com/watch?v=y4BYp7nBQmo
