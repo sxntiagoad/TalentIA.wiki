@@ -14,10 +14,12 @@ This week, I plan to continue developing the remaining requirements for the seco
 
 # Kenia Toscano
 ### 1. What work did you complete last week?
-
+Finished and presented the elevator pitch along with the corresponding presentation.
 
 ### 2. Did you face any problems?
-
+No significant issues encountered while preparing the elevator pitch.
 
 ### 3. What do you have planned for this week?
 
+* Focus on refining the feedback from the elevator pitch.
+* Continue working on the project design, including refining the architecture and component diagrams.
