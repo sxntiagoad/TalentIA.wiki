@@ -1,53 +1,56 @@
 # Table of Contents
 
-# Table of Contents
-
 1. [Architecture & Data](#1-architecture--data)
-   1. [Deployment Diagram](#11-deployment-diagram)
-   2. [Component Diagram](#12-component-diagram)
-   3. [Data Model](#13-data-model)
+   1. [High Level Design](#11-high-level-design)
+   2. [Deployment Diagram](#12-deployment-diagram)
+   3. [Component Diagram](#13-component-diagram)
+   4. [Data Model](#14-data-model)
 2. [Mockups](#2-mockups)
 3. [Repository](#3-repository)
 4. [Video](#4-video)
 
 # 1. Architecture & Data
 
-## 1.1. Deployment Diagram
-![image](https://github.com/user-attachments/assets/5dbe303c-d2fa-4aa8-9e69-802086b65fb3)
+## 1.1. High Level Design
+![High Level Design](https://github.com/user-attachments/assets/16475478-2ec6-49f4-8dd6-625d2ebc2492)
 
-The deployment diagram illustrates the components and execution environments of our web application. The application runs on a server that uses Windows as its operating system and relies on Django and React + Vite frameworks. The backend is implemented using Python, while the frontend leverages HTML, CSS, and JavaScript. External libraries are managed through requirements.txt. The application includes components such as authentication, Jobs, Services, Communications, user, and Company, all stored in an SQLite3 database. Clients access the application via browsers on devices running Windows, MacOS, or Linux, connecting through HTTP. The system also integrates with external devices like Tailwind CSS and the Gemini server via HTTP.
+## 1.2. Deployment Diagram
+![Deployment Diagram](https://github.com/user-attachments/assets/5dbe303c-d2fa-4aa8-9e69-802086b65fb3)
 
+El diagrama de despliegue ilustra los componentes y entornos de ejecución de nuestra aplicación web. La aplicación se ejecuta en un servidor con sistema operativo Windows y utiliza los frameworks Django y React + Vite. El backend está implementado en Python, mientras que el frontend emplea HTML, CSS y JavaScript. Las bibliotecas externas se gestionan a través de `requirements.txt`. La aplicación incluye componentes como autenticación, trabajos, servicios, comunicaciones, usuario y compañía, todos almacenados en una base de datos SQLite3. Los clientes acceden a la aplicación a través de navegadores en dispositivos con Windows, macOS o Linux, conectándose a través de HTTP. El sistema también se integra con dispositivos externos como Tailwind CSS y el servidor Gemini mediante HTTP.
 
-## 1.2. Component Diagram
-![DiagramaComponentes (1)](https://github.com/user-attachments/assets/c55a383d-bdfd-44d8-b40f-44cd344ec358)
+## 1.3. Component Diagram
+![Component Diagram](https://github.com/user-attachments/assets/c55a383d-bdfd-44d8-b40f-44cd344ec358)
 
-The component diagram outlines the key modules and their interactions within the web application. The system's main components include Authentication for user access management, User/Companies for profile management, Jobs and Services for managing job postings and services offered, respectively. Additionally, the diagram highlights the use of an AI module for analyzing prompts, a Chatbot for user interaction, and a Recommendation system that compares data between entities to suggest relevant services or jobs. The flow of information is facilitated through user sessions, where users can log in, register, send prompts, and manage their profiles. The components are connected, allowing the system to efficiently handle CRUD operations and provide recommendations.
+El diagrama de componentes describe los módulos clave y sus interacciones dentro de la aplicación web. Los principales componentes del sistema incluyen Autenticación para la gestión de acceso de usuarios, Usuario/Compañías para la gestión de perfiles, Trabajos y Servicios para la gestión de publicaciones de empleo y servicios ofrecidos, respectivamente. También se destaca el uso de un módulo de IA para el análisis de prompts, un chatbot para la interacción con usuarios y un sistema de recomendaciones que compara datos entre entidades para sugerir servicios o empleos relevantes. Los componentes están conectados, permitiendo que el sistema maneje eficientemente las operaciones CRUD y proporcione recomendaciones.
 
-## 1.3. Data Model
-![modelodedatosTalentia drawio (1)](https://github.com/user-attachments/assets/5a8e469f-1a59-4e8b-a513-8d6fa9cba0be)
+## 1.4. Data Model
+![Data Model](https://github.com/user-attachments/assets/5a8e469f-1a59-4e8b-a513-8d6fa9cba0be)
 
-https://drive.google.com/file/d/18N7o34Amq9jGcvgVlJgy-pHAjZp3PHJS/view?usp=sharing 
+[Ver modelo en Google Drive](https://drive.google.com/file/d/18N7o34Amq9jGcvgVlJgy-pHAjZp3PHJS/view?usp=sharing)
 
-Our system employs a comprehensive data model to facilitate seamless interactions between users, companies, and services within the platform. At the core, each user has a detailed profile encompassing personal information, role, location, language preferences, and associated categories of expertise or interest. Companies also maintain profiles containing essential details, such as contact information, location, and associated categories, enabling them to efficiently manage and advertise job opportunities.
+Nuestro sistema emplea un modelo de datos integral para facilitar las interacciones entre usuarios, empresas y servicios dentro de la plataforma. Cada usuario tiene un perfil detallado que incluye información personal, rol, ubicación, preferencias de idioma y categorías asociadas de experiencia o interés. Las empresas también mantienen perfiles con detalles esenciales, como información de contacto, ubicación y categorías asociadas, lo que les permite gestionar y anunciar oportunidades laborales de manera eficiente.
 
-The model supports the creation and management of services offered by users, categorized hierarchically into categories, subcategories, and nested categories, ensuring precise matching with user needs. Job listings are similarly organized, with details about the job requirements, salary, availability, and location, ensuring that companies can effectively connect with the right candidates.
+El modelo admite la creación y gestión de servicios ofrecidos por los usuarios, categorizados jerárquicamente en categorías, subcategorías y categorías anidadas, lo que asegura una coincidencia precisa con las necesidades de los usuarios. Las publicaciones de empleos también están organizadas, con detalles sobre requisitos, salario, disponibilidad y ubicación, asegurando que las empresas puedan conectar efectivamente con los candidatos adecuados.
 
-Applications are tracked in the system, recording the interaction between users and job postings, including application status and the date applied, allowing for a streamlined hiring process. Recruiters, linked to companies, are also part of the model, ensuring that job postings are managed efficiently.
+Las aplicaciones de trabajo se rastrean en el sistema, registrando la interacción entre usuarios y ofertas de empleo, incluyendo el estado de la aplicación y la fecha en que se aplicó, lo que permite un proceso de contratación eficiente. Los reclutadores, vinculados a las empresas, también forman parte del modelo, asegurando que las publicaciones de empleo se gestionen de manera eficiente.
 
-Overall, this data model is designed to optimize the interaction between users, companies, and services, ensuring that the right opportunities are matched with the right candidates in a structured and organized manner.
+En resumen, este modelo de datos está diseñado para optimizar la interacción entre usuarios, empresas y servicios, asegurando que las oportunidades correctas se emparejen con los candidatos adecuados de manera estructurada y organizada.
 
+# 2. Mockups
 
-## 2. Mockups
+Aquí están algunos de los mockups de la aplicación:
 
-![Imagen de WhatsApp 2024-09-04 a las 18 38 15_67b47e18](https://github.com/user-attachments/assets/3869ad7a-5100-41d2-aa58-1ec52254c5f2)
-![Imagen de WhatsApp 2024-09-04 a las 18 38 14_87cc391c](https://github.com/user-attachments/assets/11d693e5-1af6-4af8-b32f-4b2b88eb3f1f)
-![Imagen de WhatsApp 2024-09-04 a las 18 38 13_30556148](https://github.com/user-attachments/assets/e61262ff-414a-4bd4-90c1-5b01ee341030)
-![Imagen de WhatsApp 2024-09-04 a las 16 05 37_cfb7c3d1](https://github.com/user-attachments/assets/a95d629a-238e-44c5-8c5c-5aa1f3fe4f23)
-![Imagen de WhatsApp 2024-09-04 a las 18 38 15_185fbc7f](https://github.com/user-attachments/assets/2006a083-4c6d-4496-97f8-ddd91a327446)
+- ![Mockup 1](https://github.com/user-attachments/assets/3869ad7a-5100-41d2-aa58-1ec52254c5f2)
+- ![Mockup 2](https://github.com/user-attachments/assets/11d693e5-1af6-4af8-b32f-4b2b88eb3f1f)
+- ![Mockup 3](https://github.com/user-attachments/assets/e61262ff-414a-4bd4-90c1-5b01ee341030)
+- ![Mockup 4](https://github.com/user-attachments/assets/a95d629a-238e-44c5-8c5c-5aa1f3fe4f23)
+- ![Mockup 5](https://github.com/user-attachments/assets/2006a083-4c6d-4496-97f8-ddd91a327446)
 
+# 3. Repository
 
-## 3. Repository
-[GitHub Respository](https://github.com/sxntiagoad/TalentIA)
+Puedes acceder al repositorio en [GitHub](https://github.com/sxntiagoad/TalentIA).
 
-## 4. Video
-https://www.youtube.com/watch?v=y4BYp7nBQmo
+# 4. Video
+
+Mira el video de presentación [aquí](https://www.youtube.com/watch?v=y4BYp7nBQmo).
