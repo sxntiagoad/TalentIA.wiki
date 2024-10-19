@@ -5,9 +5,9 @@
    2. [Component Diagram](#13-component-diagram)
    3. [Data Model](#14-data-model)
 
-
-3. [Repository](#2-repository)
-4. [Video](#3-video)
+3. [Corporate Image](#3-corporate-image)
+4. [Repository](#4-repository)
+5. [Video](#5-video)
 
 # 1. Architecture & Data
 
@@ -22,12 +22,13 @@
 ## 1.4. Data Model
 
 ![modelodedatosTalentia drawio (2)](https://github.com/user-attachments/assets/d8bb0292-ef9b-45b9-b5fd-1e4ff17a501a)
+# 3. Corporate Image
 
-# 2. Repository
+# 4. Repository
 
 Puedes acceder al repositorio en [GitHub](https://github.com/sxntiagoad/TalentIA).
 
-# 3. Video
+# 5. Video
 
 Mira el video de presentación [aquí]().
 
