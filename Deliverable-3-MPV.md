@@ -14,7 +14,7 @@
 
 
 ## 1.3. Component Diagram
-![siagreamadecomponentes](https://github.com/user-attachments/assets/50b67389-567a-4490-93d8-a479a886ba26)
+![Imagen de WhatsApp 2024-10-19 a las 15 45 14_fa7c910c](https://github.com/user-attachments/assets/cc56e47f-cb2b-4da4-952b-a6712c1b4ac9)
 
 
 ## 1.4. Data Model
