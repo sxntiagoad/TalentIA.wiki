@@ -33,6 +33,11 @@
 ![image](https://github.com/user-attachments/assets/99103dea-5bb3-45e0-8612-0f0b0341a9cf)
 ![image](https://github.com/user-attachments/assets/8b9344e8-f62b-4e19-b5e9-981af2e4e428)
 
+## Project Incorporation
+![Captura de pantalla 2024-10-19 163717](https://github.com/user-attachments/assets/2704de90-f8ec-4555-a3e3-ef56cf694f0c)
+
+![Captura de pantalla 2024-10-19 164231](https://github.com/user-attachments/assets/e106eb6f-f4ab-4948-aa87-605983fe682b)
+
 
 # 4. Repository
 
