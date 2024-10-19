@@ -29,5 +29,5 @@ Puedes acceder al repositorio en [GitHub](https://github.com/sxntiagoad/TalentIA
 
 # 3. Video
 
-Mira el video de presentación [aquí](https://www.youtube.com/watch?v=y4BYp7nBQmo).
+Mira el video de presentación [aquí]().
 
