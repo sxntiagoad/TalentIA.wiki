@@ -7,7 +7,8 @@ This week, luckily, I didn't have any major problems.
 For this week I have planned the start of the development of the requirement that allows freelancers to post services and companies to post jobs.
 # Santiago Alvarez
 ### 1. What work did you complete last week?
-
+I complete the user logic
 ### 2. Did you face any problems?
-
+Yes, because we have the main user in a different table on the db and app on django framework
 ### 3. What do you have planned for this week?
+Improve the UI and start to work on the requirement for allow user to post service
