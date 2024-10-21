@@ -7,7 +7,8 @@ Yes, I had several problems with the chatbot since when implementing it in a loc
 For next week I plan to finish the chatbot process and start developing new requirements for delivery 3.
 # Santiago Alvarez
 ### 1. What work did you complete last week?
-
+Last week, I worked on reviewing some parts of the project and helped finish the documentation for the second delivery.
 ### 2. Did you face any problems?
-
+Yes, I had issues with some errors in the database when adding new features, but I managed to fix them after troubleshooting.
 ### 3. What do you have planned for this week?
+This week, I plan to improve the system's performance and start working on new features for the next delivery.
