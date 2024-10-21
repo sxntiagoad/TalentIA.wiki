@@ -7,7 +7,8 @@ I really didn't have any problems luckily
 For this week I plan to leave everything ready for delivery 3 and thus make a good presentation.
 # Santiago Alvarez
 ### 1. What work did you complete last week?
-
+I complete the function for post services and jobs and i implement the freelancer profile, and the logic on the backend and the ui on frontend for complete the info of every each freelancer after them register or login if they dont had completed the ingo
 ### 2. Did you face any problems?
-
+No.
 ### 3. What do you have planned for this week?
+I will work on the delivery 3
