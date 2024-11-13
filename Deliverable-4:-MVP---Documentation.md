@@ -2,8 +2,6 @@
 
 1. [Project requirements](#1-Project-requirements)
 
-# Project requirements
-
 | First Header  | Second Header | Second Header |
 | ------------- | ------------- | ------------- |
 | Content Cell  | Content Cell  | Content Cell  |
