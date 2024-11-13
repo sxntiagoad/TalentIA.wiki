@@ -33,8 +33,16 @@
 | [FR012] AI and recommendation  | The system implements an intelligent chatbot that analyzes user profiles and provides personalized recommendations for both jobs and services. The chatbot is designed to understand the specific needs of each user, analyze their professional profile, and offer relevant suggestions based on their skills, experience, and preferences.  | Yes  |
 | [FR014] Relationship Algorithm  | It seeks to employ an algorithm that is working with AI to provide much more accurate searches and bring matches according to users' searches and preferences.  | No  |
 |[FR06] Graphical Interface for Listings  | The jobs and services pages should include a graphical interface that displays customized listings of jobs and services related to the user.| No  |
+
 # 2.Infographic
 ![InfografiaP1](https://github.com/user-attachments/assets/43ee8aa4-d97b-4551-9103-eeae36f4375e)
+
+# 3. System design
+### 3.1.Deployment View
+
+### 3.2.Implementation View
+
+### 3.3.Data Model
 
 # 5.Future work
 The project is designed for high scalability, and adding a notification system is one feature that could significantly enhance user experience and engagement on the website. Additionally, two key requirements—an advanced relationship algorithm and a graphical interface for listings—are focused on deepening the connection between users and freelancers, as well as between users and companies. These improvements would help users quickly discover the most relevant options, creating a more interactive and intuitive home page that highlights personalized, high-quality matches. This focus on engagement aims to make the platform more dynamic and valuable for all users.
