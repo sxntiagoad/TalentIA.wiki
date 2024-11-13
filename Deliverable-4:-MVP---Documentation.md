@@ -38,9 +38,9 @@
 ![InfografiaP1](https://github.com/user-attachments/assets/43ee8aa4-d97b-4551-9103-eeae36f4375e)
 
 # 3. System design
-### 3.1.D
+### 3.1.Deployment View
 ![diagrama_de_despliegueTalentia drawio (1)](https://github.com/user-attachments/assets/22575764-c045-4359-b51e-5a1d0b6e3166)
-eployment View
+
 
 ### 3.2.Implementation View
 ![UML Component Diagram - Frame 1](https://github.com/user-attachments/assets/63fcc9df-513e-4cea-be91-d995fb9636aa)
