@@ -43,6 +43,7 @@
 ### 3.2.Implementation View
 
 ### 3.3.Data Model
+![modelodedatosTalentia drawio (5)](https://github.com/user-attachments/assets/14ae5c81-b468-449a-9073-2986978d486a)
 
 # 5.Future work
 The project is designed for high scalability, and adding a notification system is one feature that could significantly enhance user experience and engagement on the website. Additionally, two key requirements—an advanced relationship algorithm and a graphical interface for listings—are focused on deepening the connection between users and freelancers, as well as between users and companies. These improvements would help users quickly discover the most relevant options, creating a more interactive and intuitive home page that highlights personalized, high-quality matches. This focus on engagement aims to make the platform more dynamic and valuable for all users.
