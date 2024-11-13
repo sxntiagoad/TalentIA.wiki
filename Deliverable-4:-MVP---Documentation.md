@@ -41,6 +41,8 @@
 ### 3.1.Deployment View
 
 ### 3.2.Implementation View
+![UML Component Diagram - Frame 1](https://github.com/user-attachments/assets/63fcc9df-513e-4cea-be91-d995fb9636aa)
+
 
 ### 3.3.Data Model
 ![modelodedatosTalentia drawio (5)](https://github.com/user-attachments/assets/14ae5c81-b468-449a-9073-2986978d486a)
