@@ -2,7 +2,7 @@
 
 1. [Project requirements](#1-Project-requirements)
 
-| First Header  | Second Header | Second Header |
+| Requirement Identifier  | Requirement | Developed(yes/no) |
 | ------------- | ------------- | ------------- |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
