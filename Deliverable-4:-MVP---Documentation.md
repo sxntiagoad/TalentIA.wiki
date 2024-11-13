@@ -50,7 +50,7 @@
 # 4.Usability analysis
 | Comment / Observation  | Possible improvement action | Improvement implementation (Yes / No) |
 | ------------- | ------------- |------------- |
-| I really like the reviews section, but I would like to see an average of all the published reviews. | Add an average rating display for all reviews in the reviews section. | No |
+| I really like the reviews section, but I would like to see an average of all the published reviews. | Add an average rating display for all reviews in the reviews section. | Yes |
 | The chatbot recommendations are good, but it would be nice to see related services and jobs on the homepage that match my interests. | Display related services and jobs on the homepage based on the user's interests. | No |
 | It’s great that I can go to my dashboard when I get hired, but it would be nice if this dashboard had more options. | Enhance the dashboard with additional options for easier navigation and control. | No |
 
