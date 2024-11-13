@@ -48,18 +48,13 @@
 ### 3.3.Data Model
 ![modelodedatosTalentia drawio (5)](https://github.com/user-attachments/assets/14ae5c81-b468-449a-9073-2986978d486a)
 # 4.Usability analysis
-<html>
-<body>
-<!--StartFragment-->
-Comment / Observation | Possible Improvement Action | Improvement Implementation (Yes / No)
--- | -- | --
-I really like the reviews section, but I would like to see an average of all the published reviews. | Add an average rating display for all reviews in the reviews section. |  
-The chatbot recommendations are good, but it would be nice to see related services and jobs on the homepage that match my interests. | Display related services and jobs on the homepage based on the user's interests. |  
-It’s great that I can go to my dashboard when I get hired, but it would be nice if this dashboard had more options. | Enhance the dashboard with additional options for easier navigation and control. |  
+| Comment / Observation  | Possible improvement action | Improvement implementation (Yes / No) |
+| ------------- | ------------- |------------- |
+| I really like the reviews section, but I would like to see an average of all the published reviews. | Add an average rating display for all reviews in the reviews section. | No |
+| The chatbot recommendations are good, but it would be nice to see related services and jobs on the homepage that match my interests. | Display related services and jobs on the homepage based on the user's interests. | No |
+| It’s great that I can go to my dashboard when I get hired, but it would be nice if this dashboard had more options. | Enhance the dashboard with additional options for easier navigation and control. | No |
 
-<!--EndFragment-->
-</body>
-</html>
+
 # 5.Future work
 The project is designed for high scalability, and adding a notification system is one feature that could significantly enhance user experience and engagement on the website. Additionally, two key requirements—an advanced relationship algorithm and a graphical interface for listings—are focused on deepening the connection between users and freelancers, as well as between users and companies. These improvements would help users quickly discover the most relevant options, creating a more interactive and intuitive home page that highlights personalized, high-quality matches. This focus on engagement aims to make the platform more dynamic and valuable for all users.
 
