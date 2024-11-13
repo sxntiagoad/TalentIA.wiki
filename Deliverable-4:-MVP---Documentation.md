@@ -2,7 +2,12 @@
 
 1. [Project requirements](#1-Project-requirements)
 
+# Project requirements
 
+| First Header  | Second Header | Second Header |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
 2. [Infographic](#2-Infographic)
 3. [System design](#3-System-design)
    1. [Deployment View](#31-Deployment-View)
@@ -12,9 +17,3 @@
 5. [Future work](#5-Future-work)
 6. [Video](#5-Video)
 
-# Project requirements
-
-| First Header  | Second Header | Second Header |
-| ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
