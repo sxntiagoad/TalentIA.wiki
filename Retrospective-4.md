@@ -1,5 +1,10 @@
 ### 1. What should we keep doing (best practices)?
-
+The practices we should continue in this project include the effective distribution of work among team members. Initially, this was a bit challenging for us, but we later adopted a rotating approach to prevent errors during commits. This ensured that no group member wasted time resolving conflicts caused by overlapping contributions.
 ### 2. What should we start doing (process improvements)?
+After experiencing the challenges of working on a project as large as TalentIA, we identified several areas for improvement to avoid repeating past mistakes. At the beginning, our development process was slow because many critical features were planned for the last sprint. As we progressed, we realized how complicated it would be to implement these advanced features.
 
+By the time we reached the final requirements, many components developed earlier had to be reworked, leading to unnecessary complexity. Ideally, we should aim to minimize changes to previously developed features. This lack of foresight resulted in additional errors, as interconnected components required more adjustments. To improve, we should plan thoroughly and prioritize implementing the most complex requirements earlier, reducing the need for extensive modifications later
 ### 3. What should we stop doing (process problems and bottlenecks)?
+To address bottlenecks and improve our practices, we must start with better project planning. Each model and functionality should be clearly defined from the beginning to avoid unplanned changes during development. Having a well-defined vision of the project will minimize errors and streamline the implementation of requirements.
+
+Another issue we need to avoid is assuming that only some team members should write code. Initially, we believed two members could handle the development, but this approach led to uneven workloads. Tasks should be distributed evenly from the start, ensuring that all team members contribute to coding. This can be done by tailoring tasks to each member's preferences and strengths, enabling a more efficient implementation of project requirements and promoting active participation from everyone throughout the project.
