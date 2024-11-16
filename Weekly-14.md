@@ -1,7 +1,11 @@
 # Nicolas Rico
 ### 1. What work did you complete last week?
+Last week after deliverable 3, I started with the investigation of a way in which we could make use of a real-time chat without having to create something from scratch, so researching I found a library called react-stream chat that what it did was to completely facilitate the work of implementing a chat so that users could chat with each other.
 ### 2. Did you face any problems?
+Yes, I had a lot of problems when implementing the chat in real time because I was having a lot of errors such as messages were not being sent correctly or the connection between users was not being established correctly.
 ### 3. What do you have planned for this week?
+For next week what I have planned is to finish with the development and implementation of the chat and thus be able to start with the development of the requirement to be able to make the users could make use of freelancer services or to be able to apply for jobs of the companies.
+
 # Santiago Alvarez
 
 ### 1. What work did you complete last week?
