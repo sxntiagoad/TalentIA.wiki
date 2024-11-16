@@ -1,7 +1,10 @@
 # Nicolas Rico
 ### 1. What work did you complete last week?
+Last week after testing the application deployment we fixed all the bugs to prepare the project for a final deployment, and then I also finished the requirement to implement an interface for the administration of the services and published jobs
 ### 2. Did you face any problems?
+Fortunately I didn't have many complications apart from some minor errors
 ### 3. What do you have planned for this week?
+For this week I plan to finish what is left of the delivery, leaving everything ready in every little detail, making sure that everything is functional in order to carry out the final deployment and I also plan to correct the diagrams for the final delivery format
 # Santiago Alvarez
 
 ### 1. What work did you complete last week?
