@@ -1,7 +1,10 @@
 # Nicolas Rico
 ### 1. What work did you complete last week?
+Last week I was able to finish the implementation of the real time chat, I managed to solve all the errors that I had and so I could finish its implementation, I also started with the implementation of the requirement to be able to apply to freelancer jobs or services, in which I already made the logic of the models in the backend and also added the views to be able to make all the logic work.
 ### 2. Did you face any problems?
+I had some problems with the models because I had to update several of them to add other fields that were necessary for the correct functioning of the application, so I had to resolve some conflicts with the data that were in the database.
 ### 3. What do you have planned for this week?
+for this week I plan to start testing the application for its deployment phase so I will first try to deploy the application before it is finished to start identifying some errors that may have the application at this time and after doing that I want to start with the implementation of one of the last requirements and that is to have an interface for both freelancers and companies so they can handle requests for services or work performed by other users.
 # Santiago Alvarez
 
 ### 1. What work did you complete last week?
