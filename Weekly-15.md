@@ -8,9 +8,11 @@ for this week I plan to start testing the application for its deployment phase s
 # Santiago Alvarez
 
 ### 1. What work did you complete last week?
+Last week, I worked on improving the application's backend structure, focusing on enhancing the logic for user interactions with services and jobs. I also started creating endpoints to handle specific requests related to these interactions, ensuring the data flow is efficient.
 ### 2. Did you face any problems?
+Yes, I encountered issues with managing dependencies in the backend while integrating new functionality. These changes affected existing features, requiring me to refactor parts of the code to maintain stability across the system.
 ### 3. What do you have planned for this week?
-
+This week, I plan to complete testing for the new backend logic and ensure the endpoints work as expected. Once that’s done, I’ll shift focus to connecting the backend with the frontend to provide users with a functional and seamless experience.
 # Kenia Toscano
 
 ### 1. What work did you complete last week?
