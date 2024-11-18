@@ -9,8 +9,11 @@ For next week what I have planned is to finish with the development and implemen
 # Santiago Alvarez
 
 ### 1. What work did you complete last week?
+Last week, I focused on integrating a key feature that connects users to specific services or jobs. I worked on creating the necessary backend functionality to manage these connections and started designing the interface for a smooth user experience.
 ### 2. Did you face any problems?
+Yes, I had challenges ensuring the connections between users and services were accurately reflected in both the frontend and backend. Debugging took longer than expected, especially when testing scenarios with multiple users interacting simultaneously.
 ### 3. What do you have planned for this week?
+This week, I plan to finalize the connection feature, improving the user interface and handling edge cases. Additionally, I aim to refine the system to ensure data consistency across the app.
 
 # Kenia Toscano
 
