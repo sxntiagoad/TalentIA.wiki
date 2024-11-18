@@ -61,4 +61,4 @@ The project is designed for high scalability, and adding a notification system i
 With these enhancements, the project would truly be outstanding. As it stands, it’s already a comprehensive software solution offering a wide range of functionalities, making it a robust system with numerous benefits for its users. Considering it has been developed by university students, it’s an impressive accomplishment. In fact, it surpasses the look of a pilot project and takes on the appearance of a very professional platform.
 
 # 6. video
-Mira el video de presentación [aquí]().
+Mira el video de presentación [aquí](https://youtu.be/wMziQjQm0io?si=CQzj13YGtyIiTtgO).
