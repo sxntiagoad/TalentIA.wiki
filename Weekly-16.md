@@ -8,8 +8,11 @@ For this week I plan to finish what is left of the delivery, leaving everything 
 # Santiago Alvarez
 
 ### 1. What work did you complete last week?
+Last week, I worked on optimizing the job application process, focusing on both the frontend interface and backend logic to streamline user interactions. I also prepared some initial documentation to outline the system's workflow and how the services interact with the database.
 ### 2. Did you face any problems?
+Yes, there were some challenges with ensuring data consistency when testing scenarios involving multiple users submitting applications at the same time. Debugging these concurrency issues took longer than expected but was resolved with additional testing and adjustments to the logic.
 ### 3. What do you have planned for this week?
+This week, I’ll focus on polishing the project for the final deployment, ensuring all features are functional and error-free. I’ll also work on completing the remaining documentation and testing any overlooked edge cases to guarantee a smooth handoff and user experience.
 
 # Kenia Toscano
 
